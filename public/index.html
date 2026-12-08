@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12391d">
+    <meta name="description" content="Make everyday sustainable choices at home with personalized AI guidance, simple green habits, and transparent savings estimates.">
+    <title>EcoSmart Home — Make your home greener</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { colors: { forest: "#12391d", leaf: "#166534", mint: "#10b981", lime: "#a3e635" }, fontFamily: { sans: ["Inter", "sans-serif"], display: ["Inter", "sans-serif"] } } } };
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="/js/habits.js"></script>
+    <script defer src="/js/dashboard.js"></script>
+    <script defer src="/js/calculator.js"></script>
+    <script defer src="/js/ai.js"></script>
+    <script defer src="/js/app.js"></script>
+  </head>
+  <body class="font-sans antialiased">
+    <div class="site-shell">
+      <header class="site-header" id="home">
+        <nav class="navbar" aria-label="Main navigation">
+          <a class="brand" href="#home" aria-label="EcoSmart Home, home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M7 25.4C7 14.9 15.5 6.4 26 6.4h15.6V22c0 10.5-8.5 19-19 19H7V25.4Z" stroke="currentColor" stroke-width="4.3" stroke-linejoin="round"/><path d="M14.7 33.3c7.8-1.4 14.6-8.1 20.4-20.2M17.5 19.7l9 9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+            </span>
+            <span>EcoSmart<span class="brand-light">Home</span></span>
+          </a>
+          <button class="mobile-menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+          <div class="nav-content" id="mainNav">
+            <div class="nav-links">
+              <a class="active" href="#home">Home</a>
+              <a href="#explore">Explore</a>
+              <a href="#assistant">AI assistant</a>
+              <a href="#habits">Green habits</a>
+              <a href="#dashboard">Dashboard</a>
+            </div>
+            <a class="button button-nav" href="#assistant">Get started</a>
+          </div>
+        </nav>
+
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-landscape" aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Thoughtful changes for a greener home</p>
+            <h1 id="heroTitle">Make Your Home <span>Greener,</span> One Habit at a Time.</h1>
+            <p class="hero-description">Discover thoughtful ways to save energy, conserve water, and make everyday choices that feel good for your home and the planet.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#assistant">Find your green solution</a>
+            </div>
+          </div>
+          <div class="hero-feature-grid" aria-label="Explore sustainability topics">
+            <a class="hero-feature-card feature-green" href="#explore" data-open-category="home">
+              <span><strong>Green living</strong></span>
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a class="hero-feature-card feature-blue" href="#explore" data-open-category="water">
+              <span><strong>Mindful water</strong></span>
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a class="hero-feature-card feature-aqua" href="#explore" data-open-category="energy">
+              <span><strong>Clean energy</strong></span>
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </section>
+      </header>
+
+      <main>
+        <section class="intro-strip" id="features" aria-label="What EcoSmart Home helps with">
+          <div class="intro-copy"><span class="section-kicker">A calmer kind of progress</span><h2>Good for your home.<br><span>Gentler on the planet.</span></h2></div>
+          <p>Start where you are. Get advice for the things that matter to your household, then turn the helpful ideas into small routines you can actually keep.</p>
+          <div class="intro-points"><span>Personal guidance</span><span>Everyday habits</span><span>Clear estimates</span></div>
+        </section>
+
+        <section class="how-section" aria-labelledby="howTitle">
+          <div class="how-heading"><span class="section-kicker">How it works</span><h2 id="howTitle">A simple way to move from idea to action.</h2><p>Get the advice, habits, and context you need to make a change feel manageable.</p></div>
+          <div class="how-steps grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <article class="how-step"><span class="step-number">01</span><h3>Share what matters</h3><p>Tell EcoSmart AI about a challenge, goal, or part of your home you would like to improve.</p></article>
+            <article class="how-step"><span class="step-number">02</span><h3>Get practical ideas</h3><p>Explore a clear plan with approachable steps, cost categories, and stated assumptions.</p></article>
+            <article class="how-step"><span class="step-number">03</span><h3>Build your rhythm</h3><p>Track the habits you choose and review your activity over time in your dashboard.</p></article>
+          </div>
+        </section>
+
+        <section class="section section-explore" id="explore" aria-labelledby="exploreTitle">
+          <div class="section-heading">
+            <div><span class="section-kicker">Explore solutions</span><h2 id="exploreTitle">A greener home has many starting points.</h2></div>
+            <p>Choose an area to see practical ideas you can tailor to your space, budget, and routine.</p>
+          </div>
+          <div class="category-grid grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            <article class="category-card category-solar">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=82" alt="Solar panels collecting sunlight" loading="lazy"></div>
+              <div class="category-content"><h3>Solar & energy</h3><p>Use electricity more thoughtfully, from efficient lighting to renewable power.</p><button class="text-link" type="button" data-open-category="energy">Explore energy</button></div>
+            </article>
+            <article class="category-card category-water">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?auto=format&fit=crop&w=900&q=82" alt="Clear water flowing over river stones" loading="lazy"></div>
+              <div class="category-content"><h3>Water conservation</h3><p>Find simple ways to spot waste, use less, and make water go further.</p><button class="text-link" type="button" data-open-category="water">Explore water</button></div>
+            </article>
+            <article class="category-card category-waste">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=82" alt="Recycling bins ready for household materials" loading="lazy"></div>
+              <div class="category-content"><h3>Waste less</h3><p>Make reuse, recycling, and composting feel easier to keep up with.</p><button class="text-link" type="button" data-open-category="waste">Explore waste</button></div>
+            </article>
+            <article class="category-card category-home">
+              <div class="category-image"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=82" alt="Bright home interior with natural textures" loading="lazy"></div>
+              <div class="category-content"><h3>A healthier home</h3><p>Bring in daylight, fresh air, and materials that feel right for your home.</p><button class="text-link" type="button" data-open-category="home">Explore green home</button></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="assistant-section" id="assistant" aria-labelledby="assistantTitle">
+          <div class="assistant-intro"><span class="section-kicker">EcoSmart AI</span><h2 id="assistantTitle">Find your green solution.</h2><p>Describe a challenge at home or ask a question. Get practical steps that fit your household.</p><div class="assistant-suggestions" aria-label="Example home challenges"><button type="button" class="suggestion-button" data-chat-prompt="My electricity bill is too high. What safe, low-cost changes should I try first?" data-chat-mode="plan" data-chat-category="energy">High electricity bill</button><button type="button" class="suggestion-button" data-chat-prompt="I want to use less water at home. What practical changes should I try first?" data-chat-mode="plan" data-chat-category="water">Save more water</button><button type="button" class="suggestion-button" data-chat-prompt="My household creates too much plastic waste. How can I reduce it?" data-chat-mode="plan" data-chat-category="waste">Reduce plastic waste</button><button type="button" class="suggestion-button" data-chat-prompt="My home gets too hot in summer. How can I stay cooler without relying more on air conditioning?" data-chat-mode="plan" data-chat-category="home">Keep my home cooler</button></div></div>
+          <div class="chat-panel">
+            <div class="chat-header"><strong>EcoSmart AI</strong><button type="button" class="text-button clear-chat" id="clearChat" aria-label="Clear conversation" title="Clear conversation">Clear chat</button></div>
+            <div class="chat-mode-row" role="group" aria-label="Choose how EcoSmart AI can help"><button class="chat-mode-button active" type="button" data-mode="chat" aria-pressed="true">Ask a question</button><button class="chat-mode-button" type="button" data-mode="plan" aria-pressed="false">Build a plan</button></div>
+            <label class="sr-only" for="planCategory">Plan category</label>
+            <select class="plan-category hidden" id="planCategory" aria-label="Plan category"><option value="general">General sustainability</option><option value="energy">Energy saving</option><option value="water">Water conservation</option><option value="waste">Waste management</option><option value="home">Sustainable home</option><option value="indoor">Indoor environment</option></select>
+            <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions text"><div class="chat-welcome"><strong>What would you like to improve at home?</strong><p>Ask a question or build a practical plan.</p></div></div>
+            <div class="typing-indicator hidden" id="typingIndicator" aria-label="EcoSmart AI is thinking"><span></span><span></span><span></span></div>
+            <form class="chat-composer" id="chatForm"><label class="sr-only" for="chatInput">Message EcoSmart AI</label><textarea id="chatInput" name="message" rows="2" maxlength="1600" placeholder="Describe a home challenge…" autocomplete="off" required></textarea><button class="send-button" type="submit" aria-label="Send message"><i data-lucide="arrow-up" aria-hidden="true"></i></button></form>
+            <p class="chat-disclaimer">Check electrical, plumbing, or structural work with a qualified professional.</p>
+          </div>
+        </section>
+
+        <section class="section habits-section" id="habits" aria-labelledby="habitsTitle">
+          <div class="section-heading">
+            <div><span class="section-kicker">One day at a time</span><h2 id="habitsTitle">Small habits. Steadier progress.</h2></div>
+            <p>Mark the actions you take today. Your activity score reflects completed habits, not measured carbon savings.</p>
+          </div>
+          <div class="habits-layout">
+            <div class="habits-card"><div class="habits-card-header"><div><span class="today-label">TODAY'S CHECKLIST</span><h3>Make today a little greener</h3></div><span class="habit-date" id="habitDate"></span></div><div class="habit-list" id="habitList"></div><div class="habit-card-footer"><span>Your checklist resets each day</span><button id="resetHabits" type="button" class="text-button">Reset today</button></div></div>
+            <aside class="habit-progress-card"><div class="progress-card-top"><span>Today’s activity score</span><span class="score-status" id="scoreStatus">Ready when you are</span></div><div class="score-display"><strong id="greenScoreValue">0</strong><span>/ 100</span></div><div class="progress-track"><span id="habitProgressBar"></span></div><div class="progress-count"><span id="habitsCompletedText">0 of 7 habits done</span><strong id="habitPercentText">0%</strong></div><div class="progress-divider"></div><div class="streak-row"><span><strong id="streakValue">0 days</strong><small>5 completed habits count as a day</small></span></div><div class="score-caption">Habit score only. It does not measure energy, water, or emissions saved.</div></aside>
+          </div>
+        </section>
+
+        <section class="section dashboard-section" id="dashboard" aria-labelledby="dashboardTitle">
+          <div class="section-heading dashboard-heading"><div><span class="section-kicker">Your home, in view</span><h2 id="dashboardTitle">A clear view of your progress.</h2></div><span class="dashboard-period">Last 7 days</span></div>
+          <div class="stats-grid grid grid-cols-2 md:grid-cols-4 gap-3">
+            <article class="stat-card"><span>Today's green score</span><div><strong id="statScore">0</strong><small>/ 100</small></div></article>
+            <article class="stat-card"><span>Habits completed</span><div><strong id="statHabits">0</strong><small>/ 7 today</small></div></article>
+            <article class="stat-card"><span>Current streak</span><div><strong id="statStreak">0</strong><small>days</small></div></article>
+            <article class="stat-card"><span>Plans created</span><div><strong id="statSolutions">0</strong></div></article>
+          </div>
+          <div class="chart-grid"><article class="chart-card"><div class="chart-card-heading"><div><span>YOUR WEEK</span><h3>Habits completed</h3></div><span class="chart-legend"><i></i> Completed</span></div><div class="chart-wrap"><canvas id="weeklyHabitsChart" aria-label="Bar chart of habits completed each day over the last week"></canvas></div></article><article class="chart-card"><div class="chart-card-heading"><div><span>DAILY ACTIVITY</span><h3>Green score trend</h3></div><span class="chart-legend chart-legend-line"><i></i> Score</span></div><div class="chart-wrap"><canvas id="greenScoreChart" aria-label="Line chart of daily green habit scores over the last week"></canvas></div></article></div>
+          
+        </section>
+
+        <section class="calculator-section" id="calculator" aria-labelledby="calculatorTitle">
+          <div class="calculator-copy"><span class="section-kicker">Plan with open assumptions</span><h2 id="calculatorTitle">See what small changes could mean for your bill.</h2><p>Adjust the assumptions to get a rough monthly estimate for your household. Actual savings depend on your home, local tariffs, and habits.</p></div>
+          <div class="calculator-card"><div class="calculator-fields">
+            <label for="electricityBill">Monthly electricity bill <span>₹</span><input id="electricityBill" type="number" min="0" max="1000000" step="100" value="6000" inputmode="decimal"></label>
+            <label for="monthlyWater">Monthly water use <span>liters</span><input id="monthlyWater" type="number" min="0" max="10000000" step="100" value="15000" inputmode="numeric"></label>
+            <label for="householdMembers">People in household <span>people</span><input id="householdMembers" type="number" min="1" max="30" step="1" value="3" inputmode="numeric"></label>
+            <label for="ledBulbs">LED bulbs already installed <span>bulbs</span><input id="ledBulbs" type="number" min="0" max="60" step="1" value="6" inputmode="numeric"></label>
+          </div><div class="calculator-results"><div><span>Estimated electricity savings</span><strong id="electricSavings">₹0 <small>/ month</small></strong></div><div><span>Estimated water savings</span><strong id="waterSavings">0 <small>liters / month</small></strong></div><div class="result-highlight"><span>Estimated total bill savings</span><strong id="totalSavings">₹0 <small>/ month</small></strong></div></div><div class="calculator-tip" id="calculatorTip"><span>Enter your household details to see a practical starting point.</span></div><details class="assumptions"><summary>Adjust the estimate assumptions</summary><div class="assumption-fields"><label for="electricHabitRate">Electricity use habits<input id="electricHabitRate" type="number" min="0" max="15" step="0.5" value="6"><small>% of bill (default 6%)</small></label><label for="perBulbRate">Additional savings per non-LED bulb<input id="perBulbRate" type="number" min="0" max="3" step="0.1" value="0.5"><small>% of bill per bulb, up to 12</small></label><label for="waterSavingsRate">Water use reduction<input id="waterSavingsRate" type="number" min="0" max="50" step="1" value="15"><small>% of monthly water use</small></label><label for="waterTariff">Water tariff<input id="waterTariff" type="number" min="0" max="10" step="0.01" value="0.02"><small>₹ per liter, for cost estimate</small></label></div><p>These are configurable planning assumptions, not guaranteed results. The LED estimate assumes up to 12 relevant bulbs; adjust it to match your home.</p></details></div>
+        </section>
+      </main>
+
+        <section class="final-cta" aria-labelledby="finalCtaTitle"><div><span class="section-kicker">Your home, your next step</span><h2 id="finalCtaTitle">Ready to make one change today?</h2><p>Start with a question, then choose what feels right for your household.</p></div><div class="final-cta-actions"><a class="button button-primary" href="#assistant">Find my solution</a><a class="final-cta-link" href="#habits">Explore daily habits</a></div></section>
+      <footer class="site-footer" id="contact"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M7 25.4C7 14.9 15.5 6.4 26 6.4h15.6V22c0 10.5-8.5 19-19 19H7V25.4Z" stroke="currentColor" stroke-width="4.3" stroke-linejoin="round"/><path d="M14.7 33.3c7.8-1.4 14.6-8.1 20.4-20.2M17.5 19.7l9 9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span><span>EcoSmart<span class="brand-light">Home</span></span></a><p>Thoughtful steps toward a more sustainable home.</p><a class="footer-link" href="#assistant">Start with one small win</a><span class="copyright">© <span id="currentYear"></span> EcoSmart Home</span></footer>
+    </div>
+
+    <dialog class="category-dialog" id="categoryDialog" aria-labelledby="dialogTitle"><button class="dialog-close icon-button" type="button" id="closeCategoryDialog" aria-label="Close details"><i data-lucide="x" aria-hidden="true"></i></button><span class="section-kicker" id="dialogKicker">GREEN LIVING</span><h2 id="dialogTitle">Everyday ideas for a greener home</h2><p id="dialogDescription"></p><ul id="dialogList"></ul><a href="#assistant" class="button button-primary" id="dialogAction">Get a personal plan</a></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMessage">Saved</span></div>
+  </body>
+</html>
