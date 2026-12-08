@@ -28,7 +28,7 @@ npm install
 
 ## Environment setup
 
-The repository includes a blank local `.env` and a `.env.example`. Add your Groq API key to `.env`:
+Copy `.env.example` to `.env` in your local project folder, then add your Groq API key to `.env`:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
@@ -36,7 +36,7 @@ GROQ_MODEL=openai/gpt-oss-120b
 PORT=3000
 ```
 
-Keep `.env` private. The key is read only by the Express server and is never sent to browser JavaScript. The model in the example is the current default; choose an available model from your Groq account if needed.
+`.env` is ignored by Git. Keep it private. The key is read only by the Express server and is never sent to browser JavaScript. The model in the example is the current default; choose an available model from your Groq account if needed.
 
 ## Run the application
 
